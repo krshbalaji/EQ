@@ -1,0 +1,186 @@
+# ===============================
+# Quant Ecosystem .gitignore
+# ===============================
+
+################################
+# PYTHON
+################################
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+################################
+# VIRTUAL ENVIRONMENTS
+################################
+
+venv/
+env/
+.quant/
+quant_env/
+.venv/
+
+################################
+# PYTHON BUILD
+################################
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+################################
+# PYTHON TOOLING
+################################
+
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+################################
+# IDE / EDITORS
+################################
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+################################
+# OS FILES
+################################
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+################################
+# LOG FILES
+################################
+
+logs/
+*.log
+
+################################
+# DATA FILES
+################################
+
+data/
+datasets/
+*.parquet
+*.csv
+*.hdf5
+
+################################
+# RUNTIME OUTPUT
+################################
+
+reporting/output/
+reporting/runtime/
+reporting/audit/
+
+################################
+# MODEL FILES
+################################
+
+*.pkl
+*.joblib
+*.model
+*.onnx
+
+################################
+# API KEYS / SECRETS
+################################
+
+.env
+.env.*
+secrets.json
+credentials.json
+
+################################
+# BROKER TOKENS
+################################
+
+token.json
+access_token.json
+fyers_token.json
+
+################################
+# RAY / DISTRIBUTED CACHE
+################################
+
+ray_results/
+ray_tmp/
+
+################################
+# BACKTEST OUTPUT
+################################
+
+backtests/
+results/
+
+################################
+# STRATEGY GENERATED FILES
+################################
+
+quant_ecosystem/strategies/generated/*.py
+
+################################
+# PARQUET MARKET CACHE
+################################
+
+market_cache/
+candles/
+
+################################
+# NOTEBOOKS
+################################
+
+.ipynb_checkpoints/
+
+################################
+# TEMP FILES
+################################
+
+*.tmp
+*.temp
+*.bak
+
+################################
+# WINDOWS EXECUTABLES
+################################
+
+*.exe
+*.dll
+
+################################
+# PYARROW BINARIES
+################################
+
+*.pyd
+
+################################
+# GIT MERGE BACKUPS
+################################
+
+*.orig
+
+research_memory/
+New folder/
+
+################################
+# EQ SYSTEM RUNTIME MEMORY
+################################
+
+memory.json
+strategy_memory.json
+
+################################
+# DASHBOARD / UI CACHE
+################################
+
+*.db
+*.sqlite3
